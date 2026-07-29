@@ -344,8 +344,8 @@ CONFIG_TARGET_LCKFB_RK3566=y
  ...
 # CONFIG_DEFAULT_DEVICE_TREE="rk3568-evb"
 CONFIG_DEFAULT_DEVICE_TREE="rk3566-rk3566"
-ROCKCHIP_EARLY_DISTRO_DTB=y
-ROCKCHIP_EARLY_DISTRO_DTB_PATH="/rk-kernel.dtb"
+CONFIG_ROCKCHIP_EARLY_DISTRO_DTB=y
+CONFIG_ROCKCHIP_EARLY_DISTRO_DTB_PATH="/rk-kernel.dtb"
 ```
 > 注：CONFIG_TARGET_LCKFB_RK3566参数中的 `TARGET_LCKFB_RK3566` 需要和5.2中的 `TARGET_LCKFB_RK3566`一致
 
@@ -391,7 +391,7 @@ function select_toolchain(){
 1. 编译
 ```bash
 # 执行bash脚本
-./make.sh lckfb-rk3566
+./make.sh rk3566-lckfb
 ```
  
 ## 8 烧录uboot
